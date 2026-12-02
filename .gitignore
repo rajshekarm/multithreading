@@ -1,0 +1,12 @@
+# IntelliJ IDEA files
+.idea/
+*.iml
+
+# Compiled Java files
+*.class
+
+# Build output directories
+production/
+out/
+target/
+build/

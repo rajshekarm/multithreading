@@ -1,9 +1,11 @@
+package Futures;
 
-// IntelliJ API Decompiler stub source generated from a class file
-// Implementation of methods is not available
+import java.util.concurrent.Callable;
 
-public class FutureTask implements java.util.concurrent.Callable<java.lang.String> {
-    public FutureTask() { /* compiled code */ }
-
-    public java.lang.String call() throws java.lang.Exception { /* compiled code */ }
+public class FutureTask implements Callable {
+@Override
+    public String call()
+{
+    return "Hello";
+}
 }
